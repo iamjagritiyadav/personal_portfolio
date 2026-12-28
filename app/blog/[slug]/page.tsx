@@ -210,10 +210,10 @@ export default async function BlogPostPage({
   const relatedPosts = getRelatedPosts(post.relatedSlugs)
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="folio">
       <Navigation />
 
-      <main className="px-6 pt-28 pb-24">
+      <main className="px-6 pt-16 pb-24">
         <article className="mx-auto max-w-3xl">
           {/* Back link */}
           <Link
